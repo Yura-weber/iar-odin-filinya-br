@@ -1,0 +1,423 @@
+:root {
+    --dark-red-color: rgb(207, 205, 89);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    background: linear-gradient(to right, white, #ADFF2F);
+    
+}
+
+/* Шапка сайта */
+
+header {
+    height: 70px;
+    width: 100%;
+    background: linear-gradient(to right, white, #FFFF00);
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 40px;
+    padding-right: 40px;
+    position: fixed;
+    top: 0;
+
+}
+
+
+.logo {
+    height: 60px;
+}
+
+.nav a {
+    color: #000000;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 600;
+    margin-right: 20px;
+    transition: 0,5s;
+}
+
+.nav a:hover{
+    background-color: gold;
+    border-radius: 10px;
+    padding: 3px 7px;
+    transition: 0,5s;
+    color: red;
+}
+
+.zagolovok{
+    color:black;
+    text-align: center;
+    margin-top: 120px;
+    margin-bottom: 80px;
+}
+
+/* Блоки сайта */
+
+.block {
+    width: 100%;
+    color: #000000;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+
+/* Блок 1 */
+
+
+.b1 {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.textContent {
+    width: 600px;
+}
+
+.heroImg {
+    border-radius: 30px;
+    width: 370px;
+    transition: 0.5s;
+    cursor: pointer;
+}
+
+.heroImg:hover{
+    transform: scale(1.03);
+    box-shadow: 1px 1px 22px 1px rgba(51, 0, 0, 0.48);
+    transition: 0.5s;
+}
+
+.fact {
+    background-color: var(--dark-red-color);
+    padding: 20px;
+    border-radius: 15px;
+    margin-top: 20px;
+    transition: 0.5s;
+    cursor: pointer;
+    font-size: 20px;
+}
+
+.fact:hover{
+    transform: scale(1.03);
+    box-shadow: 1px 1px 22px 1px rgba(51, 0, 0, 0.48);
+    transition: 0.5s;
+}
+
+
+.fact ul{
+    padding-left: 20px;
+}
+
+/* Блок 2 */
+
+.captionBlock {
+    color:black;
+    text-align: center;
+}
+
+.b2 {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 300px;
+    height: 520px;;
+    padding: 20px;
+    background-color: #00FF7F;
+    border-radius: 20px;
+    margin: 20px;
+    text-align: center;
+    transition: 1s;
+}
+
+.card:hover {
+    box-shadow: 4px 4px 52px 4px rgba(37, 118, 6, 1);
+    transform: scale(1.05);
+    transition: 0.5s;
+    cursor: pointer;
+}
+
+.cardImg {
+    width: 95%;
+    border-radius: 20px;
+
+}
+
+/* Блок 4 */
+
+.b4 {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.fact1 {
+    width: 900px;
+    background: linear-gradient(85deg,rgba(37, 230, 114, 1) 0%, rgba(255, 255, 84, 1) 100%, rgba(255, 255, 255, 1) 0%);
+    padding: 20px;
+    border-radius: 15px;
+    margin-top: 20px;
+    transition: 0.5s;
+    cursor: pointer;
+    font-size: 20px;
+}
+
+.fact1:hover{
+    transform: scale(1.03);
+    box-shadow: 1px 1px 22px 1px rgba(51, 0, 0, 0.48);
+    transition: 0.5s;
+}
+
+
+/* Блок 5 */
+
+.b5 {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.fact2 {
+    width: 900px;
+    background: linear-gradient(178deg,rgba(42, 123, 155, 1) 0%, rgba(87, 199, 133, 1) 43%, rgba(237, 221, 83, 1) 100%);
+    padding: 20px;
+    border-radius: 15px;
+    margin-top: 20px;
+    transition: 0.5s;
+    cursor: pointer;
+    font-size: 20px;
+}
+
+.fact2:hover{
+    transform: scale(1.03);
+    box-shadow: 1px 1px 22px 1px rgba(51, 0, 0, 0.48);
+    transition: 0.5s;
+
+}
+
+.fact2 ol{
+    padding-left: 20px;
+}
+
+/* Блок 6 */
+
+.b6 {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.card1 {
+    width: 350px;
+    height: 650px;;
+    padding: 20px;
+    background-color: #a2ccb7;
+    border-radius: 30px;
+    margin: 20px;
+    text-align: center;
+    transition: 1s;
+}
+
+.card1:hover {
+    box-shadow: 4px 4px 48px 12px rgba(72, 169, 109, 0.38);
+    transform: scale(1.02);
+    transition: 0.5s;
+    cursor: pointer;
+}
+
+.cardImg1 {
+    width: 95%;
+    border-radius: 30px;
+
+}
+
+.btn1 {
+    width: 300px;
+    height: 40px;
+    background-color: rgb(136, 172, 37);
+    color: black;
+    border-radius: 20px;
+    border: 1px solid black;
+    transition: 0.5s;
+    cursor: pointer;
+}
+
+.btn1:hover {
+    transform: scale(1.03);
+    box-shadow: 1px 1px 22px 1px rgba(51, 0, 0, 0.48);
+    transition: 0.5s;
+
+}
+
+.btn1 a{
+    text-decoration: none;
+    color: #000000;
+}
+    
+
+
+
+/* Блок 3 */
+
+.b3 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.formBlock {
+    width: 350px;
+    background-color: var(--dark-red-color);
+    color:black;
+    border-radius: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.blockInput {
+    margin-bottom: 20px;
+}
+
+.labelText {
+    display: inline-block;
+    font-size: 18px;
+    margin-bottom: 7px;
+}
+
+.inputPole {
+    display: inline-block;
+    width: 310px;
+    border-radius: 20px;
+    background-color: white;
+    padding: 10px;
+    padding-left: 25px;
+    cursor: pointer;
+
+}
+
+.btn {
+    width: 310px;
+    height: 40px;
+    background-color: rgb(255, 255, 255);
+    color: black;
+    border-radius: 20px;
+    border: 1px solid black;
+    transition: 0.5s;
+    cursor: pointer;
+}
+
+.btn:hover {
+    transform: scale(1.03);
+    box-shadow: 1px 1px 22px 1px rgba(51, 0, 0, 0.48);
+    transition: 0.5s;
+
+}
+
+/* Футер */
+
+footer {
+    height: 100px;
+    width: 100%;
+    background: linear-gradient(to right, white, #FFFF00);
+    padding-left: 50px;
+    padding-right: 50px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+
+.socialImg {
+    width: 50px;
+    display: inline-block;
+    margin-right: 20px;
+    transition: 0.5s;
+    cursor: pointer;
+}
+
+.socialImg:hover{
+    box-shadow: 1px 1px 22px 1px rgba(51, 0, 0, 0.48);
+    transition: 0.5s;
+}
+
+
+@media (min-width:200px) and (max-width:1000px){
+    header{
+        flex-direction: column;
+        height: 90px;
+        justify-content: center;
+    }
+
+    .nav a {
+    color: #000000;
+    text-decoration: none;
+    font-size:12px;
+    font-weight: 550;
+    margin-right: 1px;
+    transition: 0,2s;
+}
+
+.nav a:hover{
+    background-color: gold;
+    border-radius: 5px;
+    padding: 1px 3px;
+    transition: 0,2s;
+    color: red;
+}
+    
+
+    .b1{
+        flex-direction: column;
+    }
+
+    .textContent {
+        width: 90%;
+                
+    }
+
+    .textContent h2,h3{
+        text-align: center;
+                
+    }
+
+    .fact1{
+        width: 90%;
+        text-align: center;
+    }
+
+    .fact2{
+        width: 90%;
+    }
+
+
+
+    footer{
+        flex-direction: column;
+        height: 120px;
+        justify-content: center;
+    }
+
+    }
+
+
+    
